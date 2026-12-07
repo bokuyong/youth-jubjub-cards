@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-08",
+  "title": "2025년 이후 첫 면허 딴 영광군 만 18~20세라면 학원 수강료 30만원",
+  "item_ids": [
+    "온통청년:b611ff254eb4"
+  ],
+  "item_titles": [
+    "영광군 사회초년생 운전면허 취득비용 지원"
+  ],
+  "deadline": "2026-12-24",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "e8d3498908c6854baa9251d6612c5da7c9f271b4ca15ff7be1929c23e9af4eec"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "658fcfc070e876d4a1b8b0640c6cc5e81e9ddf4c6754db36ddf392227e26e4f2"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "e1bcb3c6bba62bb75429b6382345504e4768bee2b2bcfce093fbf4bd01096b4c"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "6916d5cf67db4e091b7461ffb450fbc43078ba4ee271aac68a305b1809cd1e19"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "117cf7d720785b0e7252af7a15e715d3f7b811e0bac733827d845de7d252790e"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "4494936b954589adbfda47ed7e730c1ce05c80d1c0965ff549e7294b3616eaaf"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "8c2ffd68d9e84b8c0d56019f39ad858834e5f5316d839035186e92b85a4d881f"
+  },
+  "caption_sha256": "326e869678782c14778e2367b3df1e769d6c5dea3b6ac40c296a47798da230f5",
+  "first_comment_sha256": "2ce3333dcd37ccffcf4286d389c5f225ac588bf0fb392e6788546d5156a43ffe",
+  "draft_revision": 2,
+  "approved_at": "2026-12-07T16:17:50"
+}
