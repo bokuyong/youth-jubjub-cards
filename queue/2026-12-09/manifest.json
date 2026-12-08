@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "title": "익산 학교 다니며 주소까지 옮기면 대학생 최대 100만원",
+  "item_ids": [
+    "온통청년:e681b212db73"
+  ],
+  "item_titles": [
+    "주소전입 학생 지원"
+  ],
+  "deadline": "2026-12-31",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "032b33048dcb4922eb4452d4453850cb50471d257c9654127de8c4d6f85d316e"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "c6753bd2958c3d606b903771377cc6fcfd9ea35b28498bba023be605cfb8a863"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "3a1eb8672bcb0d46e5d9a22be3f2b6342cee25249078caf639d1dd20429cf524"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "e31b30a6295b9baf7bd922fbe9195331b049e66638e06aaa0f987eac1ac6f0ad"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "5dbafbb58b4de4f50328650be1292962bd1311552f19712a49ef1c4c65b6a31e"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "1b8bada559a34520b3889e9abd5ce3460e32e0ae30cc2520d709d1d01ebb02dc"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "c6488bb0f0fd0a7b8a5cd41bc025d0074e33652a3709131ec88215ef039e7ff6"
+  },
+  "caption_sha256": "7835bbca24e7a9ac70653c121d0cee870bd6b3657d7a195dfc466dbbabca4c89",
+  "first_comment_sha256": "6f3627c97b0752f7416390d9677e35d8ffe39c93e69062ed64e2870378e70d0b",
+  "draft_revision": 2,
+  "approved_at": "2026-12-08T10:14:43"
+}
