@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-08",
+  "title": "어학·자격증 응시료 1인당 10만원까지 서귀포시가 지원",
+  "item_ids": [
+    "온통청년:5e9679c83767"
+  ],
+  "item_titles": [
+    "서귀포시 취업준비 청년 자격증 등 응시료 지원사업"
+  ],
+  "deadline": "2026-12-31",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "f3cc0e0699de885a426896e3f3d606d93904ceb7276a67efd6319dc3da955eb0"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "04d6a84cdf7ca731fe420b54fa48c841ec58cc77cd6346ef44509ac2232782bc"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "67202a3f6a7152d9814ce9ffa650058e4f87bb8180afa0c321e93e954cb3ed2b"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "1781d773af171e35c8a77798665054f6d07326492207ee4faa253244817f143e"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "2861853fc766c1348b5081178a68482aee36ef6223fda4bdd7e80c1d9ae54459"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "532db8977f4f49bd26834e7ebb1cfc80973746e37569447f3ac630917c6c0daf"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "fdc03fed21f39e10cd02bd9ccddf654955b0965ee0acf1e76d46dc00e1481748"
+  },
+  "caption_sha256": "62cb441ee1effd36647d799fce4bb776b70a92c4d9f5ae5f00d51179cf112f3a",
+  "first_comment_sha256": "acab99e05c0f9a6a89e5b2cf47f0b44f755edbd85d1d488bc222de841e579f67",
+  "draft_revision": 1,
+  "approved_at": "2026-12-08T10:11:38"
+}
