@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-10",
+  "title": "서귀포 미취업 청년 시험 응시료 최대 10만원 돌려받기",
+  "item_ids": [
+    "온통청년:5e9679c83767"
+  ],
+  "item_titles": [
+    "서귀포시 취업준비 청년 자격증 등 응시료 지원사업"
+  ],
+  "deadline": "2026-12-31",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "c735a0896eda75a1715740f9e9ad2bbaf96d26b49326d7058acc0c2358e041d8"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "4217c022713d829cacb948752f0df5979a3fefda5b4ee185d0d862967ca42aae"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "2cbf5a8d0f9fc4d0cdcb4686181af40d0bb47d6199582c7ecdf82d5d19db89a9"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "ce50c8288d169b86dc7a80d079f954fbb112f278647989138e50d7eda64d635b"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "6781ecca426c414feba19fefc50e5d9d53f1a0ca5ddd2047f36bf9c1dca05095"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "1cf9b6c19d8cd7ddab69e6d059b598b95bbfa3f102a3fe055f8c7d3ec93ea8de"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "4301203febd6a81e6bf2cb015d703e09922c82a3bfa018fc90699924630b25c0"
+  },
+  "caption_sha256": "0a14715ac0e8a20a33ee4bbcefe8ec66cca4ac98a165062c2ca01215141ac495",
+  "first_comment_sha256": "82fd452e18ed9f65dbe5d00502a2656bd1483096d477397167e23d876b104b3b",
+  "draft_revision": 3,
+  "approved_at": "2026-12-10T10:11:03"
+}
