@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-11",
+  "title": "보령 어업·양식업 3년 이하 만 40세 미만 월 최대 110만원",
+  "item_ids": [
+    "온통청년:1625a38cd758"
+  ],
+  "item_titles": [
+    "청년어업인 어촌정착지원"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "6027486c63ba2a9286aab2914187346426953c8fbd20a97a131f353b41b1f08c"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "43920ee0c24deb53fd7979bf99981d11bff7b8d3736afcad92977798b479d9d8"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "3199d6b911e8e73f1dbf16bebf7529411f4eb0ef3728350ab5742fad4e81b8d4"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "55e90518a07e72d0fbbf278469bea6b436fdb105da58b12e5a6a5d721efc4c51"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "9cff028bbf3a2ffa5651ee908b1af4c2457a212e11c8332aeb7abde9f7f0b6ea"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "fb4b48a806542c532aa6982ee9724da53cad4b093675589be0563e0fca8df9ea"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "de8da307f340336f32a5f10af8885a00afe61ca966d723ebeb3251b849106356"
+    },
+    {
+      "name": "07.jpg",
+      "sha256": "080b72123f043fa2dc9aae84adc911ad4f3b9bc7f6211c5ea1b841cb719a586b"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "bbf0cb1524f153f90db0a3ecd4d362595c8ba7658d49c595bc0129217111e95b"
+  },
+  "caption_sha256": "3301e39d3a02f79f645a5c52a1f21fb715c74b7c5e8c3fc69a4d09e21c03b9eb",
+  "first_comment_sha256": "101029ede5f8d635f76eac9edb858c3d0c6a86da966dc7bdb5242bb5fab3348a",
+  "draft_revision": 4,
+  "approved_at": "2026-12-11T10:19:02"
+}
