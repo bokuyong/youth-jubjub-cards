@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "title": "만 19~39세 무주택 청년 시세 60~80%에 사는 행복주택",
+  "item_ids": [
+    "보조금24:0a708e8da0d9"
+  ],
+  "item_titles": [
+    "행복주택 공급"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "39f45a9c94cd7b33f7540fd6d8406dcb1c8ff93f773aa1ad94d26f2df0c95f04"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "ca91fbc9d1208eb3e1d8e1b77258413bd75375909652d97eeae7486c22cea6aa"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "3f0e0950e3b17d336b7bbdfc07d8eaf4bfa5d93fd51b9aa184f276486cf32df6"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "ef6f4296d2ddfc12a65b686d9d1d7d9af29a797043e2005dafd5dde1b36aa900"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "56dfcc8d07aed73a883a22c5a5bc5a3b0010e472ea4525c8447fc4c83c39904f"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "0ecf48e5c69b8b7fd77b27d512900ab005f531068bc5d30f28960c3e4911aa2b"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "4245e32748da9243f73293375507b01d139a4e37bb806d7d219f5fc1b8e15a85"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "1d6a27ab436a592c121225aa8349cc6f6f4f8acf1a545218f1619ef14174349e"
+  },
+  "caption_sha256": "7f86fb29833e333af1992545952bb8b6b073b94400d41bcaea4b64d8d0ad290a",
+  "first_comment_sha256": "a7e20403a6735bb28fbcfc48bece411aaef52baef6e78111e4699f508b2a9f54",
+  "draft_revision": 2,
+  "approved_at": "2026-12-11T15:18:16"
+}
