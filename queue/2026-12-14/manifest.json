@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-14",
+  "title": "쉼터 퇴소청소년 요건 채우면 월 50만원 최대 60개월",
+  "item_ids": [
+    "온통청년:8e61fafcb1fe"
+  ],
+  "item_titles": [
+    "위기청년 자립지원(시설퇴소청소년 자립지원수당 지원)"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "1fc7b6a25ae72aebb13c14a87d8f216a5608f743260d75895a704a707ad5862e"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "5d4739f3348a17d73bd66025d3ace0a73c8445c0e107057563dd55a4e8ce6cff"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "5781a7376ba9d75da70900566f210ccc4a3e8d4e29984097a657395eb23a4679"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "ab4ec5491beeb7b9f19b2c2b8fc44cf66f2edf92be9a0d4b034c9200571cd7a6"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "1816a6d0f26ef5c40f92b70d47c0de851be8e13c720fe4343214c3ee9cbeb6e1"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "7218e1d3ebc8d67af98c32d580ba509edea62fe591040ba95d3493146bea4834"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "69224b43d76ab47af3201eff64c4c301829cd0693634bc8806861119ab643bee"
+  },
+  "caption_sha256": "840d6d6ccc7e3141360c427a7ab9722ee52e66db3e7c11e2b3ae21e446c97f11",
+  "first_comment_sha256": "c47a8bac868569d05e9454a66a7266727dfea7fce9f6d805176cca8e5c4031b2",
+  "draft_revision": 2,
+  "approved_at": "2026-12-13T15:12:35"
+}
