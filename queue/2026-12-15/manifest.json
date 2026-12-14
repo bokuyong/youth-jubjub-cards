@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-15",
+  "title": "부모와 따로 사는 20대 미혼 자녀도 주거급여 따로 받을 수 있다",
+  "item_ids": [
+    "온통청년:e1ef2fbab9af"
+  ],
+  "item_titles": [
+    "미혼청년 주거급여 분리지급"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "5257961011fdba0c11210eabbb7acce9d0bcfdadd0370dadd18dca16865903e1"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "d457fab90391ecde008ad6d00236d4997e4fde7e427af190f8870bc0c3ba7fef"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "41b47692c74a477bb8426cd85209d4af194d6d3ad7908409bc9f7caed2ff2e90"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "720be2df963ecc5098a50bc17335322d3fb188381690fe6361930a33cef128f3"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "dc5c2c0406a0e7db20cdcab49769c69dd990af6b376dba74e96bd073b05e604f"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "40413b3ebfaaa915bae6f6507d7766439436577d73beb1ee58323b91235087b4"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "6e206045537ff8ef5b6f31f83d922293916b7f12780a3106f1d29dd54e97434e"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "37aa560393e469352a1975a90321d44b791e8032913c726775569964711e46bf"
+  },
+  "caption_sha256": "5284a09f4293ed268fb2a971a9a20e0b8a9fecd506b00185ef45ad976dabe7f6",
+  "first_comment_sha256": "e57d0c0c75637d7e01a670f88b98dcc58d048310efc57c443721281aef575078",
+  "draft_revision": 2,
+  "approved_at": "2026-12-14T15:16:12"
+}
