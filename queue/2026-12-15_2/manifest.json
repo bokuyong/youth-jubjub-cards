@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-15",
+  "title": "보호 끝난 지 5년 안 자립준비청년이라면 매월 자립수당 50만원",
+  "item_ids": [
+    "온통청년:0df2b4f14a83"
+  ],
+  "item_titles": [
+    "자립준비청년 자립수당 지급"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "8eeb35d958d42e2afbc2a123261f4f4a7c874d2e0eebe75cb536eff022d987aa"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "674e93c65f3a8e5e5e5dc22bd85e95c28e117ae2d13be33fd595470a74cad255"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "15d6719d6e107ad11204233b44ba4c5103f1925778802d1498a593911bb484c9"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "b2b1ca4d0a692eaeb67ec76e6052460264c3039c602d5445ff743f9fb3e7aa46"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "ee8f0889a85daac7a491566553909bda83adf5b996aafc51d20eda1628a9aa63"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "f1e2add984f8e8573eafa5097da4c1a3128ac5b99d0127b96ac1f9d6a66b75c5"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "153223985ba66c1748b47caa1e8fa5eac8bd83c090adbf34cf27a505626a96ed"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "d92a9850b116b3efd780a65e9fdf32919096ddac5104f8bbc220925c84ac7618"
+  },
+  "caption_sha256": "8186b2e5c9d400947d098d97601cd083fe281169c69f3bbabb7195fa09c98ef3",
+  "first_comment_sha256": "07d085f3f339a3940cd0363afcd15f7ee079bfefb78c56cda18e1eef2f5d5292",
+  "draft_revision": 3,
+  "approved_at": "2026-12-14T21:11:56"
+}
