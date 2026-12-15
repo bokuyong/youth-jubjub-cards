@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-17",
+  "title": "대학생이라면 학교 안팎에서 일하고 받는 장학금",
+  "item_ids": [
+    "수동:국가근로장학금2027-1-1차"
+  ],
+  "item_titles": [
+    "2027학년도 1학기 국가근로장학금 1차 신청"
+  ],
+  "deadline": "2027-01-07",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "80bbdadd14053c821797e1556549068189b9c364696cbb7e0e0907c4bdae99b6"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "1fb1c3b4e19655ada45636ba7bbb757198216c8a4095b315c27cb5c691c26da4"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "92e3b9c438b89fbf53ad2f048bc08e694b3bbe3dd197f42669bf4bfaadedd7c1"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "55892c17cc44b27d4806e52c689f36d52ac30fa8c6571dcf6004a623c4a69d5e"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "6475a7c427492ec4fa2c7400a865bce058992cb6a2c97c2da9ae07a481033dc2"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "f003c5a6d5d020bc5defd3200630a85d8e7d5c9643ee750a340e5a6f7eead34b"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "61d59f24ae55e9c448842d8ca32b6a86b2f170731a70df0e5d272b0af65496f8"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "c67688ee1aef2d06e9ce41b11b63ebcca3d91c4ad66153534836f35c49a9ae58"
+  },
+  "caption_sha256": "8690233634159788818d848af8bdd8202c333cfe59059155107bae173d15fd34",
+  "first_comment_sha256": "3b1f09faf9c912151712ceae40b05265267beb9d8d93fed2153a47f6e113d3a7",
+  "draft_revision": 3,
+  "approved_at": "2026-12-15T15:36:32"
+}
