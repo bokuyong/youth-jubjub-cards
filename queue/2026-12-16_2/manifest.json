@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-16",
+  "title": "국가장학금 1차 접수 중, 재학생은 이때 신청해야",
+  "item_ids": [
+    "수동:국가장학금2027-1-1차"
+  ],
+  "item_titles": [
+    "2027학년도 1학기 국가장학금 1차 신청"
+  ],
+  "deadline": "2027-01-07",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "4138cd26acef3bae660c5e33e57eed55267b12e440ef6184e7cb2807fe7bc94a"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "42342e3786ca4635700867848a3ed015cd56c2a28707f5ac1fb308b0a249e5f9"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "641f7b40794e710ea37c9f06941ce372c66d9690406406fb79f81516285988c3"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "931c203f37d678287bf81ff3fbef177df730bea6d61e73da6a2ea4b2bf074efa"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "55decc4b94951d190750f86e794d721d2c555013028a0aafd15c99fbec7790c5"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "bf9a6de16c2e211abb99cc2ad12e939a967d384daeed11758e93c3064b8f5181"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "24a205d00dcf898b5182a02a0738b106fc05ab486320c0bb532704025fbb16e5"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "54ace02e021cb3890e9108389d2e28c73ad33710badad191877f0fce687409b8"
+  },
+  "caption_sha256": "68a24a7ab693de398e23e4ca5bab861db97d6353f83e1750938d0355c22adb9f",
+  "first_comment_sha256": "56fa7615fe5bb8a66560b1bc6183f0f6a06de083493d39d48a821c9e9a402ad8",
+  "draft_revision": 3,
+  "approved_at": "2026-12-15T15:22:41"
+}
