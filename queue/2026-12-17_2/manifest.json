@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-17",
+  "title": "직업훈련 받고 싶다면 5년간 훈련비 지원 한도 300만원",
+  "item_ids": [
+    "온통청년:cad616657f5f"
+  ],
+  "item_titles": [
+    "국민내일배움카드"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "7e1092fa880bac4c7d5a7d7e1ad0039e9abdace2663a7fba0b9f6f2c94565b3d"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "70a535105fa39b838564a587b39bdd1dc4b6dfadf4fde8701548374cc4fce15f"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "3f880f68c08d562ccbcec8cb4222fd883fe70eedd722a8de8b8c293e2e20b123"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "0652fbd234e45cd95a24c14b0225be9f2c1c2524f156c69148e453f3e3e99d90"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "978f3e9bb9b6fb3938333521964122a80ee545ec09ee5a4a22d4c8ec7c9523e9"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "44f913ded40a0086628f875b33f9ab69e726ca01417ca45e3d69e28d812f216b"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "8ab8ef836a6982bfa5f32eacadaa02fcd6cf56af5e15e7d46d38933c64a8861a"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "6cd5e82857b96597a7b4061b64334d541ec094a843a2de3b31031bd763fe5086"
+  },
+  "caption_sha256": "0dc010e201da6fae3c9be9a6b9582782207802fdd49501bc8eb3ef7b80371f16",
+  "first_comment_sha256": "bdad93dfa1cab1421a1ddaff537aafa7adc2d3c90ccf4edb204a3371bb99c14a",
+  "draft_revision": 4,
+  "approved_at": "2026-12-15T21:24:49"
+}
