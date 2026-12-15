@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-16",
+  "title": "농식품 분야 진로라면 등록금 전액 + 학기당 250만원",
+  "item_ids": [
+    "수동:청년창업농장학금2027-1"
+  ],
+  "item_titles": [
+    "2027년 1학기 청년창업농장학금 장학생 선발"
+  ],
+  "deadline": "2027-01-05",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "b09a93e858136ce59d3107bb67acff7c05bcfce6a0e1f4139a4cb0d95a4fc37b"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "ca673a0f1f29ccedd6690ef9562fbeafc50d1efbbf414340b7c63f8e83b92e98"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "1427d8f7a7977f48705b6e31b930a8d77d238ac0854e427171ac11a2d5cdf240"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "d0ada03ba8b0c22ea13aeeb2e7b78c50cf42b180fc160f5f88fa716a23745a45"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "abc904994ed4224f09392ec905405574fb4dc7c83aa6c63d934227e4077b4798"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "9525661334fc3069d3e710038c8cde324be4d154e53aa4f3193f505609075659"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "483aed47898e495b52ca17a152bcfa7269f34ee65355fd3c34e47c4cef6826d7"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "4188ecc6336e3066012b0a0a4daf1382c4c4a9cf578d5f219295d7b96fa44697"
+  },
+  "caption_sha256": "77d0f7824f814417237a29659e5eebf7bb65db7f2bd2f599660a4dc9525e4c7f",
+  "first_comment_sha256": "196ca8df39a5d285b6c0e349f8ff453025f2115836d8ccfe9ebe165e7f7ad0c2",
+  "draft_revision": 3,
+  "approved_at": "2026-12-15T10:16:15"
+}
