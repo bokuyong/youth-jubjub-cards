@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-20",
+  "title": "군 복무 중 적금 들면 낸 원금만큼 나라가 더 줘요",
+  "item_ids": [
+    "수동:장병내일준비적금2026"
+  ],
+  "item_titles": [
+    "장병내일준비적금"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "1fcf3461975d0d2b27ec417f24ceb71bb85ecf02d329cad7f562d4198cd22beb"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "2abbe316a0ffeeeafe1ad9b9469779e22bfba083536a79bcac7695d18de3eb62"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "53646ea7815cf48e6d32d25ae23029774abd7bf63209e2b0816b00afc84c6e7c"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "a220da6a9c42f39c1177a3de577c3a92056f2cf92ed1bd55edb24eae454fb3c1"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "79ba625c9330fd5bd80130eae3861830b7fc4cb277033395dec47c71b6af329f"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "40f7adf424b6f540e5447bb1946159957d2b7b95fa0148bb516d05210e649d7a"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "ff5a22fe7359e6cf4af546e3309f4649f0f1b014bb6a6622b4f02a2b4aed6f53"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "2b2a436e8ea63630b9edcd206edcdfc6dac55f541391fe80dacecad1bcccc303"
+  },
+  "caption_sha256": "843c1eed9acd1b0b5f9345b38a599acbfbcb2554e65e473a488d20113845c015",
+  "first_comment_sha256": "d9d9073cad6d52a61678448543180a05a84094977c2917ba7f696652c29b8f42",
+  "draft_revision": 2,
+  "approved_at": "2026-12-16T21:32:25"
+}
