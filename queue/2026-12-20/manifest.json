@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-20",
+  "title": "부울경 고교 출신이나 건설노동자 자녀라면 등록금 장학생 모집",
+  "item_ids": [
+    "수동:협성장학생2027"
+  ],
+  "item_titles": [
+    "2027년 협성장학생 선발"
+  ],
+  "deadline": "2027-01-04",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "7939add878c90c2ef34c767511450d8779bac7d72ddc1d2ad89f669bd02772b6"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "2687c818a463c3046821292de3f944b3ea3ba9cb0cc8f524b2fb15c481a1444a"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "89b539b6bf426cbabe4e5332fb85642a02314526a852c5b6fae157590aa56b4a"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "ae984154a45931ec386460f7da74262efed32684cbd240050216660258b087c9"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "0bb2ec2061b6da264c07445aff4543b46e6e55b50943455bb59d99b47ba82250"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "c75e3e878eb9956e4954fcaaf91e1f949a0259cbd8990a92a5377634dcbcd4e8"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "0dfed25c5c9a6d5948bfe1313404151dbcffe5f4fd3c838a1e93338e39d44c21"
+    },
+    {
+      "name": "07.jpg",
+      "sha256": "3af51939bbe433c2f9c855d96c2938a0d64ed193a795745fa47c7a947d5ce18a"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "4d755182c895d4b4c545c5d9ab53916e22319c1faaa017c77045b03913fcf8f0"
+  },
+  "caption_sha256": "70159eecabe5394d3338e7b8216615208b2d4fd2994bfc35e1755e2201aadc4b",
+  "first_comment_sha256": "3ec54ac44e28b381c0b402a1a04fe5b892ec41d965dc6b4e04e959af9b886e3d",
+  "draft_revision": 2,
+  "approved_at": "2026-12-16T21:27:17"
+}
