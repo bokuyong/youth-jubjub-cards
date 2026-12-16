@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-19",
+  "title": "버스·지하철 타는 청년이라면 교통비 30% 환급",
+  "item_ids": [
+    "수동:K패스청년2026"
+  ],
+  "item_titles": [
+    "모두의카드(K-패스) 청년 대중교통비 환급"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "5bf4f2c145bdc309e7647b4e789bd0b5fb99bc059258f0645a89781af20bb9d6"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "6ed3038c009b0b48055f9bc70e47fab11ad5574447b80f99ff4fe9485fd6d231"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "8cb6548933cb7497f5ea3aaa5afd16d67b8f62e8abb54786898fc1ddb9d11219"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "1cbcc1a62d1db879690cdc33857405ad9288fac5e847476efddc82faa13b2c6d"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "ef28cc3a27a409ea494637006262e075d21297d75b7190aa8a31c604098cf003"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "cdcb1ebc70c9c0bd3c7cc4bcd6736be3986628aab478b0c7110a0aa7d0db1ad9"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "24b6049c96d99179225535ba27a28f8c08afb2607e46b6d725a9d9c13e2f1644"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "2c00d934a1d8f4fe1b04d5b63473aa8ddf5e975f18e02e0dc134253c978a864f"
+  },
+  "caption_sha256": "3fa8853cad4499c7ddcb3badb58c89be39d966a98f4de3d33f4bbd21bb216ffe",
+  "first_comment_sha256": "07126365852d3e070a459060df46d7983e494d9131b27c7a9f9b70e4de34b9b3",
+  "draft_revision": 3,
+  "approved_at": "2026-12-16T10:32:38"
+}
