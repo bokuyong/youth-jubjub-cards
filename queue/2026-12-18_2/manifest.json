@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-18",
+  "title": "구직 중인 청년, 1유형에 선정되면 월 60만원씩 6개월",
+  "item_ids": [
+    "수동:국민취업지원제도2026"
+  ],
+  "item_titles": [
+    "국민취업지원제도"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "b496936340fff3f6c59488db77c8fb075807bf3a950b806a3059f6fd22a28200"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "9835d5481a7644ed6594d0d2e0fa6de97970aed8894a1ff8359d8e2a28801e56"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "5ea06085d4bfb659cc52599a9080068d0da92a51bb8707d01e06e19f8eecb9c5"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "24f1f9a2dbfd41b8738694d055cae42253c3cdfcdb43b26374ecc25211dcac3d"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "ea1298dba898d551928cbcdeea33f79257f1e830d6136018098b9a58165b9f0d"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "c2917df749ee36db4b4f2443399409bfd4798763137aa37c309c22254542867a"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "6bdb0b2ed30b646bb685d21714a070249ba35473df93e6fa0af9b609281eed7b"
+    },
+    {
+      "name": "07.jpg",
+      "sha256": "c61efcbe038a10e0ddd9ab06a806a14535dcad77dd5656e99e590307245d6e65"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "bf0423b61c44957dc9c224149d8985f07142389fd074f9ea6b4b1f2f1ad4f962"
+  },
+  "caption_sha256": "1993765081a4c2f8368deaeb7aa77b73c2f96fbf8367ceaeac40ce656b64abb2",
+  "first_comment_sha256": "81b43934672b625b3d427f5b7bdbdf46d422113480f50c8745952e913d5c30f3",
+  "draft_revision": 3,
+  "approved_at": "2026-12-16T10:27:19"
+}
