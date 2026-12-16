@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-19",
+  "title": "집 없는 청년이라면 청약통장 이자 최대 연 4.5%",
+  "item_ids": [
+    "수동:청년주택드림청약통장2026"
+  ],
+  "item_titles": [
+    "청년 주택드림 청약통장"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "f58dd3d0cce614ef4d8b22e2de1a64aba4c856ed813a9460c381bfcc93af26a9"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "00f4d5f13fd182a029224c0b7aaae4cf9fdb744f727c52c509efbac949c5fdf1"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "b964371553b2dc933992c8bda213e6f5bc29cd2195d5c4acdb4c32eb77ecd123"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "6dc26c6653480255ea2499e7932479162bfdf4f7641301fd97ea61cd8b3020b0"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "12a03b570a849c6f1d9cf33f0460abf9d07615d33f2d1979917ff0ca49ef4c17"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "9ce3205ef3f8fe04394eee6e3c75494cca5a968b47f4b5a58779b4c297d44499"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "3d84ccd7ffe4da670e89209316b1595cbaf18e25cece1f70fa9446925dce3a5d"
+    },
+    {
+      "name": "07.jpg",
+      "sha256": "121f01ac4a5eb46274f93ccf53f87bdda90f1406be6760a7e8edb82ca4222129"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "9766b3b65cbe945629520a177c3aa3a9f4fd58bd9934c6a8a69aa3fdc261409e"
+  },
+  "caption_sha256": "09bf8ec8d1ca1190916fe5c01acefdf9db46785fc0f814fba9936b39de672b5d",
+  "first_comment_sha256": "6638089a29eac45ccb6c16ede15f6335c6db4768514de7ce16cc386ec32c734c",
+  "draft_revision": 2,
+  "approved_at": "2026-12-16T21:20:50"
+}
