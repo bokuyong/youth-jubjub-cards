@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-21",
+  "title": "장학생 뽑히면 서울 장학관 보증금·임대료 재단이 전액 지원",
+  "item_ids": [
+    "수동:백암주거지원장학생2027"
+  ],
+  "item_titles": [
+    "2027년 백암복지재단 주거지원장학생 모집"
+  ],
+  "deadline": "2027-01-03",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "b50b5c58040a05c4f63eac2561b3039037976f6e5a94ae8df984ed930cfa28e7"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "7262d492069fef935fc6b78621e0157a9fcf9b4c05ca003e135b8c53b433c240"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "72143003ed51b6ffbac700988e5f8291567fbd9f2fbe291809adcbfc73d5d85f"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "e29b5c1f6d42eb75514601f1f0da911b0495be4f760e36575eef5db3d6295a53"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "3b8fa828666c9f6d5cce77214f5608b01da20b983d53dbd10065df6a3113f091"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "26c136fd09c83a341e17bfba1102de4d739179b07dd097cce1c8671d72abe0bd"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "ed5496a0c849099f8cd34fcdb6dae97e3776572c5b473c1607a46cdd157c54f9"
+    },
+    {
+      "name": "07.jpg",
+      "sha256": "21e27cacc93a8230db72b9e6a6e4561a36add03e1b0c4027ba76b3d8ed32b573"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "1e4af316c87789be914f8572f7f706a999efc6da7638d8c23c26cbdaab978482"
+  },
+  "caption_sha256": "d4b30ecea592f3b7ea37a27486015631913cd472575896d9fa45ef2468e952e2",
+  "first_comment_sha256": "7b85e38c2bf79a5f3d05113fdfc921bba2f5f6c57c67a2c5da08a76f13a5d14b",
+  "draft_revision": 2,
+  "approved_at": "2026-12-17T15:13:39"
+}
