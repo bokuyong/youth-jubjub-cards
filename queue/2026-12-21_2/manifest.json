@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-21",
+  "title": "만 19세 이하 임신부라면 병원비 최대 120만원 국민행복카드로 지원",
+  "item_ids": [
+    "보조금24:727f2943abe8"
+  ],
+  "item_titles": [
+    "청소년산모 임신·출산 의료비 지원"
+  ],
+  "deadline": null,
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "125707958468fa61f911146f16ce0a0a51c3a183c9ffb5f1fb3059c64e0c65c6"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "937d4781d6c6596b57240ad572a9efd1d3fe4c74bffdea320fbbf648d3f5334e"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "3c1b6e60c7c62c8b6adc57604f93bc6ed1af6c36b3aab702eebdbb3cad8d7660"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "86b3fba34d5b3adb87b94f0e7297450ca997e4d305999429549701045f052729"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "c1e6046c7944de8594c51f705e4b2f12d4a18b7db704be1787952fab5ec32660"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "3057dd00f15c90a5b1e18424eb27e3475e1fe64b2c56ea7ef0d67fae7406c664"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "f297ca763920bc3bdbfd7d6d2621e5f77f8744082ba15ea3fc461dd8d168d1dd"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "c9807f47740751c429bf3def14c459dc47f53dc0149b29f6339245697d4dd531"
+  },
+  "caption_sha256": "dd80dda0e114bcea55b76e70552dac49501bd468c2ba42f6b8d877f6d1d4607d",
+  "first_comment_sha256": "b1561a8689897a12ece4571abe35666e4a40d104eda39a709770509458a4e332",
+  "draft_revision": 4,
+  "approved_at": "2026-12-17T21:14:55"
+}
