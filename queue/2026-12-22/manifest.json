@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-22",
+  "title": "서울 1998~2008년생 유료 AI 1년 무료 이용권 신청",
+  "item_ids": [
+    "수동:서울청년AI성장권2027"
+  ],
+  "item_titles": [
+    "서울 청년 AI 성장권(상용 AI 유료 버전 1년 무료)"
+  ],
+  "deadline": "2027-01-29",
+  "images": [
+    {
+      "name": "00.jpg",
+      "sha256": "e79241ee4deb27c60d9dc819b4b331502264e4e7e0424a274e7db4bb5da10306"
+    },
+    {
+      "name": "01.jpg",
+      "sha256": "9874c4c5d207009c9433570ee8337d9c755b24767433a1665340677a9cbcfa1a"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "fd0cf5760378680755c1e331deff067e9d8fb42e781ad33b16ec4b36d179e5e3"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "29357ab8b7c0654ae60270affed2dacd9a6e3c657e72eea4b236e3ff3e71052f"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "df3c1fe644b935c3a156befd9a2e3ed940db9521eca177878482c27511ee23b9"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "a6234fb54cb190e6765eb78a06d9b639a022246c0889475e6f97913a627aa62b"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "ec5ed64018a2edadd759ad20eea655f9e64d7807965e006e4323df252082c3a6"
+    }
+  ],
+  "reel": {
+    "name": "reel.mp4",
+    "sha256": "9a7782f2724a467bf477e48b45e6f1d3c7a8ff6c8f696f2ac8e887e7d72320fe"
+  },
+  "caption_sha256": "a3ddd16577276c85803b68f6492194231c05de9cb5090208f85c345eb24d7436",
+  "first_comment_sha256": "61bd2e8761d1d371e0e98ca48a950bbd28dc227fe2541c9a53df9fd7776525ab",
+  "draft_revision": 3,
+  "approved_at": "2026-12-19T10:15:34"
+}
